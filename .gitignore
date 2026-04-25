@@ -7,7 +7,6 @@ client/build/
 dist/
 
 # Environment files
-.env
 server/.env
 
 # Logs
@@ -18,7 +17,6 @@ pnpm-debug.log*
 *.log
 
 # Editor / IDE
-.vscode/
 .idea/
 
 # Coverage / test output
@@ -42,7 +40,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Environment variables
-.env
 
 # Build files
 dist/
@@ -53,5 +50,5 @@ build/
 Thumbs.db
 
 # IDE files
-.vscode/
 .idea/
+config.bat
